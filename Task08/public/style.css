@@ -1,0 +1,22 @@
+body {margin:0;background:#f1f5f8;color:#182f42;font:16px/1.5 system-ui}
+header {background:#163450;padding:18px 5%}
+header a {color:white;font-weight:600}
+main {max-width:1180px;margin:32px auto;padding:0 4% 40px}
+h1 {font-size:1.75rem;margin:0 0 20px}
+a {color:#075e96;text-decoration:none;margin-right:12px}
+a:hover {text-decoration:underline}
+.scroll {overflow:auto;margin:20px 0;border-radius:10px}
+table {border-collapse:collapse;width:100%;background:white;white-space:nowrap}
+th,td {padding:12px;text-align:left;border-bottom:1px solid #dfe7ef}
+th {background:#deebf3}
+tr:hover {background:#f6fafc}
+input,select,button,.button {font:inherit;padding:8px 12px;border:1px solid #aebfcc;border-radius:6px;box-sizing:border-box}
+button,.button {display:inline-block;background:#086858;color:white;border:0;cursor:pointer;margin-right:10px}
+.danger {color:#ab2939}
+.remove {background:#ab2939}
+.card {max-width:590px;background:white;padding:28px;margin:auto;border-radius:12px}
+.card>label {display:block;margin:14px 0}
+.card select,.card>label input {display:block;width:100%;margin-top:5px}
+fieldset {border:0;margin:16px 0;padding:0}
+fieldset label {margin-right:20px}
+output {color:#086858}
